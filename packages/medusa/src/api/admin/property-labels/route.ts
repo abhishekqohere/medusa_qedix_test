@@ -6,6 +6,8 @@ import {
 import { HttpTypes } from "@medusajs/framework/types"
 import { ContainerRegistrationKeys } from "@medusajs/framework/utils"
 
+export const AUTHENTICATE = false
+
 /**
  * List property labels.
  * @since 2.10.3
